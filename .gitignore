@@ -1,0 +1,5 @@
+# Kit make.fun (bukan bagian dari entry — hanya alat build lokal)
+kit.tar.gz
+u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e-kit/
+__pycache__/
+*.pyc
